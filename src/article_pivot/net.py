@@ -21,7 +21,7 @@ import urllib.request
 NETWORK_ATTEMPTS = 3
 BACKOFF_SECONDS = (5, 15)
 TRANSIENT = re.compile(
-    r"time limit|timed? out|connection (reset|closed)|unexpected disconnect|remote end hung up"
+    r"time limit|timed? ?out|http2 framing layer|connection (reset|closed)|unexpected disconnect|remote end hung up"
     r"|early eof|ssl_error_syscall|ssl.*(interrupt|reset|closed)|recv failure|send failure"
     r"|unexpected_eof|eof occurred in violation of protocol"
     r"|empty reply from server|returned error: (502|503|504)|http/\S+ (502|503|504)"
